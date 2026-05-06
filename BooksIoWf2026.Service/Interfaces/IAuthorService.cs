@@ -1,0 +1,17 @@
+﻿using BooksIoWf2026.Service.Common;
+using BooksIoWf2026.Service.DTOs.Author;
+
+namespace BooksIoWf2026.Service.Interfaces
+{
+    public interface IAuthorService
+    {
+        Result<List<AuthorListDto>> GetAll();
+        Result<AuthorListDto> GetById(int id);
+        Result<AuthorDetailsDto> GetDetails(int id);
+        Result<AuthorUpdateDto> GetForUpdate(int id);
+        //bool Exist(string FirstName, string LastName);
+        Result Add(AuthorCreateDto authorDto);
+        Result Update(AuthorUpdateDto authorDto);
+        Result Delete(int id);
+    }
+}

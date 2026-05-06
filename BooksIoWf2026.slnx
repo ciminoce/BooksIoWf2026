@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BooksIoWf2026.Data/BooksIoWf2026.Data.csproj" />
+  <Project Path="BooksIoWf2026.Entities/BooksIoWf2026.Entities.csproj" />
+  <Project Path="BooksIoWf2026.Ioc/BooksIoWf2026.Ioc.csproj" />
+  <Project Path="BooksIoWf2026.Service/BooksIoWf2026.Service.csproj" />
+  <Project Path="BooksIoWf2026.Windows/BooksIoWf2026.Windows.csproj" />
+</Solution>
